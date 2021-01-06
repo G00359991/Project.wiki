@@ -1,4 +1,5 @@
 User Guide:
+
 1:In order to use the app, first make sure it is running in visual studio code, click on BackEnd folder to bring down server.js and right click on the file, selecting open in integrated terminal as you do. With that done, simply type in node server.js within the terminal, and the app will be up and running. You may also need your own mongoDB database to match the one stated within the code, but it may just link to the one I've already made. 
 
 2:Regardless, within the url, provided that isn't an issue, type in localhost:4000 and enter in order to bring up the app on your web page. You'll first be greeted with the home page that displays the exact time of your locality, and welcomes you as a gamer. 
